@@ -1,0 +1,6 @@
+classification,mean,std,count
+Extreme Fear,0.0079,0.0219,14
+Extreme Greed,0.021,0.0528,114
+Fear,0.0109,0.0344,91
+Greed,0.0098,0.0329,193
+Neutral,0.0084,0.0364,67
